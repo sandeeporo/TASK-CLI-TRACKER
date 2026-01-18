@@ -1,9 +1,4 @@
-#include <iostream>
-#include <fstream>
-#include <string>
-#include <vector>
-#include <ctime>
-
+#include <bits/stdc++.h>
 using namespace std;
 
 string extractValue(string line, string key) {
